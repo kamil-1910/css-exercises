@@ -1,1 +1,13 @@
-/* Add CSS Styling */
+.one {
+    font-size: 28px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+
+#two {
+    background-color: yellow;
+}
+
+#three {
+    background-color: black;
+    color: white
+}
